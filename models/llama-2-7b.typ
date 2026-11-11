@@ -178,7 +178,7 @@ SwiGLU的标准写法
 一般形式为
 
 $
-"SwiGLU"(x) = W_"down" "SiLU"(W_"gate" x dot.o W_"up" x)
+"SwiGLU"(x) = W_"down" "SiLU"(W_"gate" x dot.op W_"up" x)
 $
 
 gate_proj 负责判断每个维度有多重要，up_proj 负责提供候选特征。两者逐元素相乘后，模型就能根据当前输入动态调节信息流。

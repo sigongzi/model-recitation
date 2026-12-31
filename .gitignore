@@ -3,3 +3,9 @@ copy/
 *.pdf
 AGENTS.md
 .claude/
+research-plan/
+transformers-main/
+vllm-dev-dual-chunk-attn/
+
+models/Qwen3.8-Flash-Next_old.typ
+craft/
